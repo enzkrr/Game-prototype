@@ -1,4 +1,4 @@
-# Game-prototype
-A Shoot'em up game written in Javascript
-## Introduction
-It's a project that I developed myself.
+# Jogo da Navinha
+Um jogo de Shoot'em up escrito em Javascript
+## Introdução
+É um projeto iniciante com propósito de entender mais sobre Javascript.
